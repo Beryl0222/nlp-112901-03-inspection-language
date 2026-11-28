@@ -1,0 +1,128 @@
+{
+  "format": 1,
+  "records": [
+    {
+      "id": "r01",
+      "kind": "lexicon",
+      "namespace": "coat",
+      "received_order": 1,
+      "title": "涂层线班前术语",
+      "text": "面检时的灰点可以是灰尘。清洗后才从漆片出来的灰点通常指微孔，返工班把砂眼亦用于描述微孔。",
+      "references": []
+    },
+    {
+      "id": "r02",
+      "kind": "lexicon",
+      "namespace": "assembly",
+      "received_order": 2,
+      "title": "装配线术语",
+      "text": "料盘上的散落小点称灰点，若擦拭后消失，记录为外来附着。",
+      "references": []
+    },
+    {
+      "id": "r03",
+      "kind": "inspection",
+      "namespace": "coat",
+      "received_order": 3,
+      "title": "初检件 C-51",
+      "text": "壳口见两个灰点，拟擦拭，不排除光斑。",
+      "references": []
+    },
+    {
+      "id": "r04",
+      "kind": "inspection",
+      "namespace": "coat",
+      "received_order": 4,
+      "title": "复检串号 S-51",
+      "text": "同位灰点清洗后仍存，尾端另有可擦附着。壳下未发现划痕。",
+      "references": [
+        "r03"
+      ]
+    },
+    {
+      "id": "r05",
+      "kind": "inspection",
+      "namespace": "assembly",
+      "received_order": 5,
+      "title": "复检件 A-15",
+      "text": "密封边缘的砂眼复拍仍在。装配面灰点擦掉了。",
+      "references": []
+    },
+    {
+      "id": "r06",
+      "kind": "inspection",
+      "namespace": "coat",
+      "received_order": 6,
+      "title": "复检件 C-52",
+      "text": "缝口擦掉，下一工位重拍见孔，法兰内侧缺口与此无关。",
+      "references": []
+    },
+    {
+      "id": "r07",
+      "kind": "inspection",
+      "namespace": "assembly",
+      "received_order": 7,
+      "title": "检验件 A-17",
+      "text": "复验判定有涂层微孔。料盘内两个灰点随吹风消失。",
+      "references": []
+    },
+    {
+      "id": "r08",
+      "kind": "usage",
+      "namespace": "lesson",
+      "received_order": 8,
+      "title": "已发的练习清单",
+      "text": "涂层组练习采用 C-51 与 C-52，应用能力为涂层微孔和附着区分。",
+      "references": [
+        "r03",
+        "r06"
+      ]
+    },
+    {
+      "id": "r09",
+      "kind": "usage",
+      "namespace": "holdout",
+      "received_order": 9,
+      "title": "已评分比较",
+      "text": "独立验证采用 S-51 与 A-15，复验类别包括微孔和夹杂，已向两个班组发比较。",
+      "references": [
+        "r04",
+        "r05"
+      ]
+    },
+    {
+      "id": "r10",
+      "kind": "correction",
+      "namespace": "coat",
+      "received_order": 10,
+      "title": "返工号更正",
+      "text": "追溯卡确认 S-51 就是 C-51，复检确是同一壳口，尾端观察指装配隔离带。",
+      "references": [
+        "r03",
+        "r04"
+      ]
+    },
+    {
+      "id": "r11",
+      "kind": "review",
+      "namespace": "assembly",
+      "received_order": 11,
+      "title": "资质及审校意见",
+      "text": "检验组林只能确认装配线异常。A-15 的砂眼没有工序证据能确认到涂层微孔。",
+      "references": [
+        "r05"
+      ]
+    },
+    {
+      "id": "r12",
+      "kind": "plan",
+      "namespace": "shared",
+      "received_order": 12,
+      "title": "下一轮覆盖",
+      "text": "两线验证必须分别有一个独立微孔、一个可证实的外来附着。缝口类至少保留一份训练材料。已发练习视为已见。",
+      "references": [
+        "r08"
+      ]
+    }
+  ]
+}
